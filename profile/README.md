@@ -8,18 +8,18 @@
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=898579868269293578&amp;scope=bot+applications.commands&amp;permissions=1375278984446">Add to Discord</a> ·
   <a href="https://xenonbots.com/dashboard">Dashboard</a> ·
-  <a href="https://xenonbots.github.io/docs/">Documentation</a> ·
+  <a href="https://docs.xenonbots.com/">Documentation</a> ·
   <a href="https://xenonbots.com/pricing">Premium</a> ·
   <a href="https://discord.gg/hp74f9JFA4">Support</a>
 </p>
 
 ### Get started
 
-- [Add XenonBots and set permissions](https://xenonbots.github.io/docs/setup/)
-- [Set up welcome and goodbye messages](https://xenonbots.github.io/docs/welcome-goodbye/)
-- [Publish a ticket panel](https://xenonbots.github.io/docs/tickets/)
-- [Configure AutoMod and Anti-Nuke](https://xenonbots.github.io/docs/automod-antinuke/)
+- [Add XenonBots and set permissions](https://docs.xenonbots.com/setup/)
+- [Set up welcome and goodbye messages](https://docs.xenonbots.com/welcome-goodbye/)
+- [Publish a ticket panel](https://docs.xenonbots.com/tickets/)
+- [Configure AutoMod and Anti-Nuke](https://docs.xenonbots.com/automod-antinuke/)
 
 ### Follow the project
 
-The [changelog](https://xenonbots.github.io/docs/changelog/) covers new features and improvements. Use [GitHub Issues](https://github.com/XenonBots/community/issues/new/choose) for reproducible bugs and [Discussions](https://github.com/XenonBots/community/discussions/categories/ideas) to propose features. For server setup, account, or billing questions, reach the team through [Discord support](https://discord.gg/hp74f9JFA4).
+The [changelog](https://docs.xenonbots.com/changelog/) covers new features and improvements. Use [GitHub Issues](https://github.com/XenonBots/community/issues/new/choose) for reproducible bugs and [Discussions](https://github.com/XenonBots/community/discussions/categories/ideas) to propose features. For server setup, account, or billing questions, reach the team through [Discord support](https://discord.gg/hp74f9JFA4).
